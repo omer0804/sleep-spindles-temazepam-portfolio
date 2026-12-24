@@ -13,3 +13,8 @@ preprocessed/backup/
 
 # Windows launcher (local paths)
 Open_Project.bat
+
+# Local environment and unfinished sample extensions
+.venv/
+results/holdout/
+results/all/

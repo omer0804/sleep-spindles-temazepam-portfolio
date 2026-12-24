@@ -1,0 +1,13 @@
+# Original research workflow; install in a separate environment.
+numpy
+pandas
+scipy
+matplotlib
+mne
+xlrd
+ipywidgets
+jupyterlab
+yasa==0.7.0
+# Optional interactive manual annotation:
+# mne-qt-browser
+# PyQt6
