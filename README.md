@@ -1,33 +1,75 @@
-# Temazepam and sleep spindles (Sleep-EDF telemetry)
+# How temazepam changes sleep spindle density
 
-Does one night of temazepam, compared with placebo, change sleep spindles?
+An end-to-end EEG data analysis project using the public Sleep-EDF telemetry dataset. The question: **does spindle activity change after one night of temazepam compared with placebo in the same participants?**
 
-**Main completed analysis (10 paired subjects):** median N2/N3 spindle density increased from 4.54 to 6.11 spindles/min; all 10 subjects showed an increase (paired Wilcoxon, p = 0.002). See [the results table](results/comparison_table.csv) and [the decision log](DECISIONS.md) for the detector checks and limitations. This is a small research sample, not a clinical conclusion.
+**10 participants · 20 nights · 29,670 candidate spindle detections · Python / Jupyter / MNE**
 
-- Data: Sleep-EDF Expanded, sleep telemetry subset (PhysioNet). Not in this repo; put it in `sleep-edf-temazepam/`.
-- Channel: Fpz-Cz (main), Pz-Oz (check only).
-- Main outcome: spindle density in N2+N3, paired Wilcoxon, 10 subjects.
-- Code, run in order (each notebook reads the files the previous one saved):
-  - `config.py`: every setting and shared function, in one place
-  - `01_preprocessing.ipynb`: raw EDF to clean N2/N3 stage vectors (saves `preprocessed/`)
-  - `02_spindle_detection.ipynb`: RMS detector and its checks (saves `results/spindles.csv`)
-  - `03_statistics.ipynb`: placebo vs temazepam, robustness, sigma power, sensitivity
-  - `04_exploratory_so_coupling.ipynb`: preliminary spindle-slow oscillation coupling
-- `archive/`: the single notebook used for the workshop presentation.
-- Analysis decisions and their sources: `DECISIONS.md`.
+![Paired sleep spindle density for ten participants](portfolio/figures/density.png)
 
-## Reproducing the analysis
+Spindle density increased from a median of **4.54 to 6.11 events per minute** in N2/N3 sleep. The median within-person increase was **31.5%**, and all ten participants showed an increase (two-sided paired Wilcoxon, p = 0.002).
 
-Download the Sleep-EDF Expanded sleep-telemetry files and subject spreadsheet from PhysioNet into the `sleep-edf-temazepam/` directory. Install the Python dependencies used by the notebooks (MNE-Python, NumPy, pandas, SciPy, Matplotlib, IPython, Jupyter, xlrd and YASA for the optional detector comparison). The portfolio copy defaults to the completed original sample (`SUBJECT_SET = "original"` in `config.py`); the planned holdout remains documented and is not presented as a completed confirmatory test. Saved notebook outputs include intermediate runs; the committed `results/` tables are the reference for the completed analysis.
+This is a small, exploratory research sample; it is not a clinical conclusion or a validated clinical detector.
 
-This public portfolio snapshot retains the source notebooks, derived data, figures and research decision log; the original development history is kept separately.
+## Research approach
+
+The Sleep-EDF telemetry recordings come from a double-blind crossover study. Each participant contributed one placebo night and one temazepam night. We analyzed the completed original cohort of ten participants, using frontal EEG (Fpz–Cz, 100 Hz) and the sleep-stage annotations.
+
+1. **Prepare the EEG.** Apply a 0.3–35 Hz FIR filter, select N2/N3 epochs, reject artifacts automatically and inspect remaining eligible epochs visually. The saved masks retain 94.7% of the eligible epochs.
+2. **Extract spindle candidates.** Filter to 11–16 Hz, calculate a 100 ms RMS envelope, detect threshold crossings, merge gaps shorter than 0.5 s and retain events lasting 0.5–2 s.
+3. **Compare conditions.** Normalize detections by eligible counted time, then compare paired participant-level densities using a Wilcoxon signed-rank test. Individual detections are not treated as independent samples.
+4. **Challenge the result.** Vary detector parameters, compare with YASA and sigma power, and examine candidate detections visually.
+
+![Example EEG filtering and RMS envelope](results/sigma_rms_example.png)
+
+A key analytical decision was to use **one threshold per participant for both nights**. The threshold uses the average of the two nights' RMS means and standard deviations (mean + 1.5 SD). This avoids redefining the baseline separately for each condition and potentially normalizing away the very change we want to measure.
+
+## Robustness and limitations
+
+![Sensitivity to threshold, duration and frequency band](portfolio/figures/sensitivity.png)
+
+| Analysis | Median placebo | Median temazepam | Median paired % change |
+| --- | ---: | ---: | ---: |
+| Original detector (events/min) | 4.54 | 6.11 | +31.5% |
+| Stricter detector (events/min) | 3.41 | 4.75 | +35.7% |
+| YASA (events/min) | 3.06 | 4.68 | +49.8% |
+| Sigma power (µV²/Hz) | 3.43 | 4.14 | +22.6% |
+
+![Paired changes in sigma power and YASA spindle density](portfolio/figures/independent_checks.png)
+
+All four analyses show an increase in all ten participants (paired Wilcoxon p = 0.002 in each). These are complementary checks on the **same** cohort, not independent replication.
+
+The original amplitude-based detector is imperfect: approximately one third of candidates in a small blind visual review by one non-expert rater were doubtful. An A7-feature filter attenuated the density effect (7/10 increased, p = 0.084); its local baseline may partly remove sustained sigma changes. The stricter detector was selected after examining the original sample. No held-out replication was completed. The follow-up slow-oscillation/spindle coupling analysis was exploratory and did not establish a change in coupling.
+
+See the [research decision log](DECISIONS.md) for the full record, including unsuccessful approaches.
+
+## Explore the project
+
+**Start here:** [Portfolio walkthrough](00_portfolio_walkthrough.ipynb) — a short, executable Jupyter notebook that checks the committed derived data, reconstructs the paired statistics and displays the figures. It does not require downloading the raw EEG.
+
+| Notebook | Purpose |
+| --- | --- |
+| [01 · Preprocessing](01_preprocessing.ipynb) | EDF loading, sleep stages, filtering, automatic and manual artifact rejection |
+| [02 · Spindle detection](02_spindle_detection.ipynb) | RMS detector, threshold selection and detector validation |
+| [03 · Statistics](03_statistics.ipynb) | Paired comparison, robustness and spectral power |
+| [04 · Exploratory coupling](04_exploratory_so_coupling.ipynb) | Slow-oscillation coupling, exploratory follow-up |
+
+The original research notebooks require the raw public EEG files; their shared settings live in [config.py](config.py). The [results table](results/comparison_table.csv) contains the main and secondary outcomes.
+
+To reproduce the portfolio statistics and figures from the committed data:
+
+```bash
+python -m pip install -r requirements.txt
+python -m portfolio.analysis
+```
+
+For notebook setup, full raw-data instructions and scope, see [Reproducing the analysis](docs/REPRODUCING.md).
 
 ## Contributors
 
-- **Omer Aharonovich** — original EEG workshop project and subsequent independent extensions.
+- **Omer Aharonovich** — research question, analytical design, detector development, Python analysis and subsequent independent extensions.
 - **[Chloe Cook](https://github.com/chlo3cook)** — collaborator on the original EEG workshop project, including manual EEG artifact annotation and preprocessing.
 
-The project began as a collaborative final project of an EEG workshop (MNE-Python) at Bar-Ilan University. Subsequent extensions were carried out by Omer.
+Originally developed as a collaborative final project in the EEG Analysis in Python workshop at Bar-Ilan University (December 2026).
 
 ## Data and citation
 

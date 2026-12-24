@@ -1,5 +1,7 @@
 # Decision log
 
+> Historical record of research decisions. The completed portfolio covers the original ten participants only. The planned held-out analysis below was started but not completed; no confirmatory results are claimed.
+
 Every analysis choice is taken from the literature first, then adapted to our data.
 
 | Date | Decision | Source / reason |
