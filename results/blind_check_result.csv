@@ -1,0 +1,3 @@
+detector,scored,judged spindle,precision %,95% CI %
+new with two thresholds,20,13,65.0,41–85
+one threshold,20,13,65.0,41–85

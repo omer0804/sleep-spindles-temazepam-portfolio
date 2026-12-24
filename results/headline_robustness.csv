@@ -1,0 +1,4 @@
+,n,placebo mean,temazepam mean,mean diff (T-P),95% CI low,95% CI high,Cohen d_z,t-test p,Wilcoxon p,n higher on T
+N2+N3 density /min (headline),10.0,4.559,6.178,1.619,0.932,2.306,1.686,0.0,0.002,10.0
+N2 density /min,10.0,4.99,6.516,1.526,0.878,2.174,1.684,0.0,0.002,10.0
+N3 density /min (descriptive),10.0,3.397,5.155,1.758,0.853,2.664,1.389,0.002,0.002,10.0

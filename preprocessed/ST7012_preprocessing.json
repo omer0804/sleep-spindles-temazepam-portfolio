@@ -1,0 +1,41 @@
+{
+  "night_id": "ST7012",
+  "subject": 1,
+  "night": 2,
+  "inspector": "Omer",
+  "date": "2026-12-02T13:07",
+  "main_channel": "EEG Fpz-Cz",
+  "broad_band": [
+    0.3,
+    35.0
+  ],
+  "filter_kw": {
+    "method": "fir",
+    "phase": "zero",
+    "fir_design": "firwin",
+    "fir_window": "hamming"
+  },
+  "p2p_max_uv": 500,
+  "flat_sd_uv": 1.0,
+  "hf_band": [
+    20.0,
+    35.0
+  ],
+  "hf_z_max": 3.0,
+  "n2n3_epochs": 695,
+  "auto_rejected": 5,
+  "auto_p2p": 0,
+  "auto_flat": 0,
+  "auto_hf": 5,
+  "manual_rejected": 7,
+  "n2n3_kept": 683,
+  "manual_bad_epochs": [
+    65,
+    161,
+    361,
+    366,
+    368,
+    589,
+    898
+  ]
+}

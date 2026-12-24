@@ -1,0 +1,8 @@
+measure,placebo median,temazepam median,n higher on T,rank-biserial r,Wilcoxon p
+SO /min,7.0829,6.6106,4/10,-0.5273,0.1602
+SO p2p µV,108.2727,103.1157,3/10,-0.4909,0.1934
+% spindles coupled,14.504,14.4997,6/10,-0.2364,0.5566
+% SOs with spindle,7.9389,10.5859,10/10,1.0,0.002
+MVL balanced,0.2341,0.2061,4/10,-0.3091,0.4316
+coupled spindle p2p µV,41.8075,41.0896,5/10,-0.0545,0.9219
+preferred phase shift T-P (deg),,,3/10 later,-0.4909,0.1934

@@ -1,0 +1,33 @@
+{
+  "night_id": "ST7101",
+  "subject": 10,
+  "night": 1,
+  "inspector": "Chloe",
+  "date": "2026-12-02T10:19",
+  "main_channel": "EEG Fpz-Cz",
+  "broad_band": [
+    0.3,
+    35.0
+  ],
+  "filter_kw": {
+    "method": "fir",
+    "phase": "zero",
+    "fir_design": "firwin",
+    "fir_window": "hamming"
+  },
+  "p2p_max_uv": 500,
+  "flat_sd_uv": 1.0,
+  "hf_band": [
+    20.0,
+    35.0
+  ],
+  "hf_z_max": 3.0,
+  "n2n3_epochs": 608,
+  "auto_rejected": 34,
+  "auto_p2p": 15,
+  "auto_flat": 0,
+  "auto_hf": 21,
+  "manual_rejected": 0,
+  "n2n3_kept": 574,
+  "manual_bad_epochs": []
+}

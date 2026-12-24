@@ -1,0 +1,101 @@
+variant,subject,condition,threshold µV,density /min,median dur s,median freq Hz
+"main (1.5 SD, ≤2.0 s, 11–16 Hz)",1,placebo,6.073,3.202,0.67,13.38
+"main (1.5 SD, ≤2.0 s, 11–16 Hz)",1,temazepam,6.073,6.09,0.76,12.963
+THRESH_SD 1.0,1,placebo,4.981,6.307,0.75,13.158
+THRESH_SD 1.0,1,temazepam,4.981,8.882,0.84,12.903
+THRESH_SD 2.0,1,placebo,7.165,1.534,0.63,13.559
+THRESH_SD 2.0,1,temazepam,7.165,3.713,0.71,13.0
+max duration 1.3 s,1,placebo,6.073,3.039,0.66,13.393
+max duration 1.3 s,1,temazepam,6.073,5.521,0.72,12.963
+band 12–15 Hz,1,placebo,5.426,2.999,0.65,13.571
+band 12–15 Hz,1,temazepam,5.426,5.542,0.73,13.194
+"main (1.5 SD, ≤2.0 s, 11–16 Hz)",2,temazepam,10.77,7.162,0.92,12.264
+"main (1.5 SD, ≤2.0 s, 11–16 Hz)",2,placebo,10.77,3.617,0.81,12.857
+THRESH_SD 1.0,2,temazepam,8.845,9.314,1.0,12.109
+THRESH_SD 1.0,2,placebo,8.845,6.028,0.88,12.766
+THRESH_SD 2.0,2,temazepam,12.694,4.795,0.83,12.329
+THRESH_SD 2.0,2,placebo,12.694,2.105,0.75,12.893
+max duration 1.3 s,2,temazepam,10.77,5.572,0.81,12.281
+max duration 1.3 s,2,placebo,10.77,3.141,0.75,12.903
+band 12–15 Hz,2,temazepam,9.438,5.992,0.91,12.585
+band 12–15 Hz,2,placebo,9.438,3.701,0.81,13.021
+"main (1.5 SD, ≤2.0 s, 11–16 Hz)",5,temazepam,8.589,5.791,0.9,12.805
+"main (1.5 SD, ≤2.0 s, 11–16 Hz)",5,placebo,8.589,4.593,0.84,13.0
+THRESH_SD 1.0,5,temazepam,6.994,8.014,0.98,12.755
+THRESH_SD 1.0,5,placebo,6.994,6.823,0.89,12.987
+THRESH_SD 2.0,5,temazepam,10.184,3.912,0.84,12.838
+THRESH_SD 2.0,5,placebo,10.184,2.944,0.78,13.028
+max duration 1.3 s,5,temazepam,8.589,4.723,0.81,12.8
+max duration 1.3 s,5,placebo,8.589,3.916,0.78,13.0
+band 12–15 Hz,5,temazepam,8.14,5.531,0.91,12.879
+band 12–15 Hz,5,placebo,8.14,4.298,0.83,13.077
+"main (1.5 SD, ≤2.0 s, 11–16 Hz)",6,placebo,7.033,4.895,0.785,13.734
+"main (1.5 SD, ≤2.0 s, 11–16 Hz)",6,temazepam,7.033,6.181,0.81,13.636
+THRESH_SD 1.0,6,placebo,5.699,7.503,0.86,13.684
+THRESH_SD 1.0,6,temazepam,5.699,8.987,0.9,13.571
+THRESH_SD 2.0,6,placebo,8.368,3.014,0.73,13.793
+THRESH_SD 2.0,6,temazepam,8.368,3.831,0.74,13.69
+max duration 1.3 s,6,placebo,7.033,4.347,0.74,13.75
+max duration 1.3 s,6,temazepam,7.033,5.528,0.78,13.636
+band 12–15 Hz,6,placebo,6.617,4.75,0.77,13.765
+band 12–15 Hz,6,temazepam,6.617,6.061,0.8,13.636
+"main (1.5 SD, ≤2.0 s, 11–16 Hz)",7,placebo,6.735,3.87,0.75,12.712
+"main (1.5 SD, ≤2.0 s, 11–16 Hz)",7,temazepam,6.735,5.636,0.78,12.698
+THRESH_SD 1.0,7,placebo,5.514,6.122,0.82,12.658
+THRESH_SD 1.0,7,temazepam,5.514,8.39,0.88,12.662
+THRESH_SD 2.0,7,placebo,7.956,2.377,0.705,12.712
+THRESH_SD 2.0,7,temazepam,7.956,3.507,0.72,12.727
+max duration 1.3 s,7,placebo,6.735,3.49,0.72,12.736
+max duration 1.3 s,7,temazepam,6.735,5.061,0.74,12.712
+band 12–15 Hz,7,placebo,6.094,3.36,0.7,12.931
+band 12–15 Hz,7,temazepam,6.094,5.27,0.76,12.857
+"main (1.5 SD, ≤2.0 s, 11–16 Hz)",8,temazepam,7.518,6.136,0.77,13.208
+"main (1.5 SD, ≤2.0 s, 11–16 Hz)",8,placebo,7.518,4.485,0.73,13.462
+THRESH_SD 1.0,8,temazepam,6.139,8.57,0.85,13.158
+THRESH_SD 1.0,8,placebo,6.139,7.057,0.81,13.415
+THRESH_SD 2.0,8,temazepam,8.897,3.847,0.72,13.25
+THRESH_SD 2.0,8,placebo,8.897,2.555,0.68,13.559
+max duration 1.3 s,8,temazepam,7.518,5.583,0.74,13.2
+max duration 1.3 s,8,placebo,7.518,4.139,0.71,13.462
+band 12–15 Hz,8,temazepam,6.972,5.748,0.76,13.286
+band 12–15 Hz,8,placebo,6.972,4.052,0.715,13.569
+"main (1.5 SD, ≤2.0 s, 11–16 Hz)",9,temazepam,5.83,6.206,0.815,12.963
+"main (1.5 SD, ≤2.0 s, 11–16 Hz)",9,placebo,5.83,4.451,0.75,13.068
+THRESH_SD 1.0,9,temazepam,4.786,8.659,0.89,12.963
+THRESH_SD 1.0,9,placebo,4.786,7.201,0.83,13.021
+THRESH_SD 2.0,9,temazepam,6.873,4.103,0.76,13.014
+THRESH_SD 2.0,9,placebo,6.873,2.681,0.71,13.115
+max duration 1.3 s,9,temazepam,5.83,5.544,0.77,12.963
+max duration 1.3 s,9,placebo,5.83,4.12,0.73,13.063
+band 12–15 Hz,9,temazepam,5.406,5.744,0.82,13.068
+band 12–15 Hz,9,placebo,5.406,4.1,0.74,13.158
+"main (1.5 SD, ≤2.0 s, 11–16 Hz)",10,placebo,10.065,5.403,0.82,12.992
+"main (1.5 SD, ≤2.0 s, 11–16 Hz)",10,temazepam,10.065,6.006,0.89,12.838
+THRESH_SD 1.0,10,placebo,8.272,8.278,0.93,12.931
+THRESH_SD 1.0,10,temazepam,8.272,8.435,0.98,12.766
+THRESH_SD 2.0,10,placebo,11.859,3.165,0.76,13.043
+THRESH_SD 2.0,10,temazepam,11.859,3.982,0.8,12.891
+max duration 1.3 s,10,placebo,10.065,4.774,0.77,13.0
+max duration 1.3 s,10,temazepam,10.065,5.009,0.81,12.821
+band 12–15 Hz,10,placebo,9.162,5.004,0.82,13.115
+band 12–15 Hz,10,temazepam,9.162,5.622,0.88,12.903
+"main (1.5 SD, ≤2.0 s, 11–16 Hz)",11,temazepam,8.987,6.487,0.89,13.314
+"main (1.5 SD, ≤2.0 s, 11–16 Hz)",11,placebo,8.987,5.507,0.89,13.235
+THRESH_SD 1.0,11,temazepam,7.431,9.166,0.99,13.265
+THRESH_SD 1.0,11,placebo,7.431,8.086,0.995,13.231
+THRESH_SD 2.0,11,temazepam,10.543,4.035,0.8,13.333
+THRESH_SD 2.0,11,placebo,10.543,3.324,0.8,13.258
+max duration 1.3 s,11,temazepam,8.987,5.291,0.81,13.333
+max duration 1.3 s,11,placebo,8.987,4.647,0.81,13.235
+band 12–15 Hz,11,temazepam,8.433,6.025,0.89,13.372
+band 12–15 Hz,11,placebo,8.433,5.155,0.89,13.333
+"main (1.5 SD, ≤2.0 s, 11–16 Hz)",12,placebo,11.072,5.564,0.78,12.5
+"main (1.5 SD, ≤2.0 s, 11–16 Hz)",12,temazepam,11.072,6.084,0.84,12.295
+THRESH_SD 1.0,12,placebo,9.115,8.984,0.87,12.5
+THRESH_SD 1.0,12,temazepam,9.115,9.264,0.93,12.295
+THRESH_SD 2.0,12,placebo,13.03,3.09,0.75,12.5
+THRESH_SD 2.0,12,temazepam,13.03,3.527,0.77,12.308
+max duration 1.3 s,12,placebo,11.072,5.1,0.75,12.5
+max duration 1.3 s,12,temazepam,11.072,5.453,0.8,12.295
+band 12–15 Hz,12,placebo,10.151,5.034,0.78,12.621
+band 12–15 Hz,12,temazepam,10.151,5.75,0.83,12.385

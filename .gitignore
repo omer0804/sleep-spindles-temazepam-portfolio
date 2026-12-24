@@ -1,0 +1,15 @@
+# Raw data (download from PhysioNet, see README)
+sleep-edf-temazepam/
+Data/
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+
+# Local backups of the notebook
+*backup*.ipynb
+*(old*).ipynb
+preprocessed/backup/
+
+# Windows launcher (local paths)
+Open_Project.bat

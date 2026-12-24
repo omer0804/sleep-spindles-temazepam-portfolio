@@ -1,0 +1,40 @@
+{
+  "night_id": "ST7111",
+  "subject": 11,
+  "night": 1,
+  "inspector": "Chloe",
+  "date": "2026-12-03T22:25",
+  "note": "stages.csv and this log rebuilt by Claude (section-6b logic) from Chloe's saved bad-annot.fif; recomputed BAD_auto matched the file exactly",
+  "main_channel": "EEG Fpz-Cz",
+  "broad_band": [
+    0.3,
+    35.0
+  ],
+  "filter_kw": {
+    "method": "fir",
+    "phase": "zero",
+    "fir_design": "firwin",
+    "fir_window": "hamming"
+  },
+  "p2p_max_uv": 500,
+  "flat_sd_uv": 1.0,
+  "hf_band": [
+    20.0,
+    35.0
+  ],
+  "hf_z_max": 3.0,
+  "n2n3_epochs": 632,
+  "auto_rejected": 36,
+  "auto_p2p": 13,
+  "auto_flat": 0,
+  "auto_hf": 24,
+  "manual_rejected": 5,
+  "n2n3_kept": 591,
+  "manual_bad_epochs": [
+    736,
+    780,
+    958,
+    962,
+    963
+  ]
+}
